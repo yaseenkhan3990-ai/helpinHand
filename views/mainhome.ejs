@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope for all</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="static/style.css"/>
+
+</head>
+<body>
+    <header class="header_container">
+       <div class="desktop-header header_main">
+        <div class="header_mainn">
+            <a href="#">contact</a>
+            <a href="#">donation</a>
+            <a href="#">more</a>
+        </div>
+        <div>
+            <strong style="color: white !important;">Hope for All</strong>
+        </div>
+        <div class="btn_box">
+            <i class="ri-mail-unread-fill"></i>
+            <i class="ri-global-line"></i>
+        </div>
+       </div>
+
+       <div class="mobile-header header_main">
+        
+        <div>
+            <strong style="color: white;">Hope for All</strong>
+        </div>
+        <div class="btn_box">
+            <i class="ri-mail-unread-fill"></i>
+            <i class="ri-global-line"></i>
+        </div>
+       </div>
+    </header>
+
+
+    <section class="page1">
+            <div class="donate_btn" onclick="donate()"><img style="width: 100%; height: 100%;" src="https://www.shutterstock.com/image-vector/heart-hand-vector-icon-600nw-1017516478.jpg"/></div>
+        <div class="banner">
+            <!-- <div class="hii">
+            <div class="img_box">
+                <video autoplay muted loop src="/views/video/3695933-hd_1920_1080_24fps.mp4" />
+            </div>
+            <div>
+                <h1>HHHHHHHH</h1>
+            </div>
+
+            </div>
+
+            <div class="img_box">
+                <video autoplay muted loop src="/views/video/3695949-hd_1920_1080_24fps.mp4" />
+            </div> -->
+            
+        
+
+            <div class="content_contain">
+               <div class="content">
+                  <h1>Every contribution, big or small, creates real change.</h1>
+                  <input type="number" id="amount" placeholder="Enter amount" />
+                  <button onclick="donate()">Donate</button>
+                </div>
+               <div class="img_box">
+                <img src="https://media.istockphoto.com/id/458065911/photo/poor-family-at-slum-area.jpg?s=612x612&w=0&k=20&c=hGsL1Qk0Snl9tR7xIkcfHaNPWJo00LVGrjykXwbpwn4="/>
+               </div>
+            </div>
+             
+
+            <div class="content_contain">
+               <div class="content">
+                  <h1>Every contribution, big or small, creates real change.</h1>
+                  <input type="number" id="amount" placeholder="Enter amount" />
+                  <button onclick="donate()">Donate</button>
+                </div>
+               <div class="img_box">
+                <img src="https://image.cnbcfm.com/api/v1/image/106856441-1616133451584-gettyimages-1220094157-AFP_1TH2N0.jpeg?v=1616133147"/>
+               </div>
+            </div>
+
+            <div class="content_contain">
+               <div class="content">
+                  <h1>Every contribution, big or small, creates real change.</h1>
+                  <input type="number" id="amount" placeholder="Enter amount" />
+                  <button onclick="donate()">Donate</button>
+                </div>
+               <div class="img_box">
+                <video muted loop autoplay playsinline src="/video/3695933-hd_1920_1080_24fps.mp4"  type="video/mp4"></video>
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page2">
+        <div class="x">
+        <h1 class="heading">
+           Every contribution, big or small, creates real change.
+           When you give a little more, you help us reach more people, offer more support, and create a deeper impact. 
+        </h1>
+        </div>
+</section>
+    
+
+     <section class="page3"> 
+      <div class="image_grid">
+        <div class="img_box">
+          <img src="https://w.ndtvimg.com/sites/3/2021/05/26185039/660x330-black-fungus.jpg"/>
+        </div>
+        
+        <div class="img_box">
+          <img src="https://dkprodimages.gumlet.io/campaign/4829/AaryashHunger23092022_B2.jpg?format=webp&w=400&dpr=2.6"/>
+        </div>
+        <div class="img_box">
+          <img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/inOA4ghj8ypw/v0/-1x-1.webp"/>
+        </div>
+        <div class="img_box">
+          <img src="https://missionhealreview.wordpress.com/wp-content/uploads/2016/05/poverty-l.jpg?w=604"/>
+        </div>
+
+       </div>    
+     </section>
+
+     <section class="page4">
+      <div class="video_content">
+        <video muted loop autoplay playsinline src="/video/3695933-hd_1920_1080_24fps.mp4" type="video/mp4"></video>
+      </div>
+     </section>
+
+
+     <section class="page5">
+        <div class="story_contain">
+          <div class="story">
+              <p>When you help someone, you’re not just fixing a problem—you’re touching a life.</p>
+          </div>
+
+           <div class="story">
+              <p>A small act of kindness can turn someone’s worst day into a hopeful one, and that feeling stays with them.</p>
+          </div>
+
+          <div class="story">
+              <p>Helping creates connection, trust, and a quiet strength that spreads from one person to another.</p>
+          </div>
+          <div class="story">
+              <p>When people help more, the world feels less lonely and more human</p>
+          </div>
+          <div class="story">
+              <p>Kindness doesn’t make you weaker; it makes you part of something bigger, where hearts lift each other up.</p>
+          </div>
+        </div>
+     </section>
+     <footer class="footer">
+  <div class="footer-container">
+
+    <div class="info">
+      <h3>Hope for All</h3>
+      <p>
+        We are a non-profit NGO helping people in need with food, education,
+        and medical support.
+      </p>
+    </div>
+
+    <div class="social_links">
+      <h4>Follow Us</h4>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Twitter">Twitter</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="LinkedIn">LinkedIn</a>
+    </div>
+
+    <div class="more_info">
+      <h4>Support Our Cause</h4>
+      <p>
+        Your donation helps change lives. Every small contribution makes a
+        big difference.
+      </p>
+      <button class="donate-btn" onclick="donate()">Donate Now</button>
+    </div>
+
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollToPlugin.min.js"></script>
+    <script src="static/script.js"></script>
+
+</body>
+<script defer>
+
+  async function donate(){
+
+  let amount = document.getElementById("amount").value;
+  if(!amount){
+     amount=50;
+  }
+  const res = await fetch("/create-order", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ amount })
+  });
+
+  const order = await res.json();
+
+  const options = {
+    key: "rzp_test_ogWSDJgUskpZhC", // public key
+    amount: order.amount,
+    currency: "INR",
+    name: "Hope for All",
+    description: "Support Us",
+    order_id: order.id,
+    handler: async function (response) {
+      const verify = await fetch("/verify-payment", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(response)
+      });
+
+      const data = await verify.json();
+      if (data.success) {
+        alert("successful Thank You very much!❤️");
+      } else {
+        alert("Payment verification failed");
+      }
+    }
+  };
+
+  const rzp = new Razorpay(options);
+  rzp.open();
+}
+</script>
+</html>
